@@ -4,7 +4,7 @@ title: About
 permalink: /about
 ---
 
-Hi there! I'm Asher ['æʃə] and my Chinese name is Zheng Anshun (郑安顺) [ʈʂə̂ŋ ān ʂwə̂n]. I'm a third-year PhD student at [UT Austin](https://www.utexas.edu/) advised by Prof. [Jessy Li](https://jessyli.com/) and Prof. [David Beaver](https://liberalarts.utexas.edu/linguistics/faculty/dib97). I'm in the syntax/semantics group and computational linguistics group at UT.
+Hi there! I'm Asher ['æʃə] and my Chinese name is Zheng Anshun (<span style="font-family: 'Noto Serif SC', serif;">郑安顺</span>) [ʈʂə̂ŋ ān ʂwə̂n]. I'm a third-year PhD student at [UT Austin](https://www.utexas.edu/) advised by Prof. [Jessy Li](https://jessyli.com/) and Prof. [David Beaver](https://liberalarts.utexas.edu/linguistics/faculty/dib97). I'm in the syntax/semantics group and computational linguistics group at UT.
 
 Before that I did a master's in Speech and Language Processing (i.e., Computational Linguistics) with *distinction* at [University of Edinburgh](https://www.ed.ac.uk/), advised by Dr. [Catherine Lai](https://homepages.inf.ed.ac.uk/clai/). Previous to that, I received a B.A. in English Language and Literature from [Hanyang University](https://www.hanyang.ac.kr/web/eng), *summa cum laude*.
 
