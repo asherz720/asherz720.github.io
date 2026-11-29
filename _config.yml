@@ -1,61 +1,41 @@
-url: "asherz.ling"
-# baseurl: /asherz720.github.io
-# Basic Information 
-title: Asher Zheng
-position: Ph.D. at UT Austin
-# subposition: Chair of the Chinese Student and Scholar Association (CSSA)
-# subposition_link: https://nyu-medicine-cssa.github.io
+# Basic Information
+title: Anshun Asher Zheng
+position: Ph.D. Student at UT Austin
 affiliation: University of Texas at Austin
 subaffiliation: The Department of Linguistics
 affiliation_link: https://www.utexas.edu/
 subaffiliation_link: https://liberalarts.utexas.edu/linguistics/
 email: asher[dot]zheng[at]utexas[dot]edu
-address: 305 E. 23rd Street STOP B5100, Austin, TX 78712
-address_link: https://www.google.com/maps/place/UT+Austin+Department+of+Linguistics/@30.2837947,-97.7394035,17z/data=!4m10!1m2!2m1!1sut+austin+linguistics+address!3m6!1s0x8644b5006996b543:0x902c32097df6183b!8m2!3d30.284932!4d-97.7354492!15sCh11dCBhdXN0aW4gbGluZ3Vpc3RpY3MgYWRkcmVzcyICSAGSARV1bml2ZXJzaXR5X2RlcGFydG1lbnTgAQA!16s%2Fg%2F11vk8_6tlj?entry=ttu
 
+# SEO
+keywords: Asher Zheng, linguistics, computational linguistics, semantics, pragmatics, NLP, UT Austin
+description: Asher Zheng is a PhD student at UT Austin studying semantics, pragmatics, and computational discourse.
 
-
-# Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
-
-# Links 
-# If you don't need one of them, you may delete the corresponding line.
+# Links
 google_scholar: https://scholar.google.com/citations?hl=en&user=EcgXeOMAAAAJ
 cv_link: assets/files/Anshun Zheng.pdf
 github_link: https://github.com/asherz720
 linkedin: https://www.linkedin.com/in/anshun-zheng-56924020b/
 twitter: https://twitter.com/Asher_Zheng00
 
-
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
+# Images
 avatar: ./assets/img/avatar.JPG
-# logo: ./assets/img/logo.png
-favicon: ./assets/img/favicon_ut.png
-favicon_dark: ./assets/img/favicon_ut_dark.png
 
 # Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: false
 
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-# google_analytics: UA-111540567-4
-
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
+# Build
+plugins:
+  - jekyll-remote-theme
 remote_theme: yaoyao-liu/minimal-light
 
-# The following files will be removed from the generated website.
 exclude:
   - Gemfile
   - Gemfile.lock
-  - README.md
-  - README_zh_Hans.md
-  - README_zh_Hant.md
-  - README_de.md
   - LICENSE
-  - minimal-light.gemspec
+  - README.md
+  - .history
+  - .sass-cache
+  - .bundle
+  - cv
+  - cv.zip

@@ -1,7 +1,9 @@
 _site
 .sass-cache
+.jekyll-cache
 Gemfile.lock
 *.gem
 .DS_Store
-.jekyll-cache
+.history
+.bundle
 git-update.sh

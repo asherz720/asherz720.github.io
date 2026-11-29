@@ -1,0 +1,379 @@
+% LaTeX Curriculum Vitae Template
+%
+% Copyright (C) 2004-2009 Jason Blevins <jrblevin@sdf.lonestar.org>
+% http://jblevins.org/projects/cv-template/
+%
+% You may use use this document as a template to create your own CV
+% and you may redistribute the source code freely. No attribution is
+% required in any resulting documents. I do ask that you please leave
+% this notice and the above URL in the source code if you choose to
+% redistribute this file.
+
+\documentclass[letterpaper]{article}
+\usepackage[super]{nth}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{amssymb}
+
+% Comment the following lines to use the default Computer Modern font
+% instead of the Palatino font provided by the mathpazo package.
+% Remove the 'osf' bit if you don't like the old style figures.
+\usepackage[T1]{fontenc}
+\usepackage[sc,osf]{mathpazo}
+\usepackage{bold-extra}
+\usepackage{titlesec}
+\usepackage{color}
+
+
+
+
+% Set your name here
+\def\name{\color{olive}\bfseries \sc Anshun Asher Zheng}
+
+% Replace this with a link to your CV if you like, or set it empty
+% (as in \def\footerlink{}) to remove the link in the footer:
+\def\footerlink{https://asherz720.github.io/}
+
+% The following metadata will show up in the PDF properties
+\hypersetup{
+  colorlinks = true,
+  urlcolor = black,
+  pdfauthor = {\name},
+  pdfkeywords = {economics, statistics, mathematics},
+  pdftitle = {\name: Curriculum Vitae},
+  pdfsubject = {Curriculum Vitae},
+  pdfpagemode = UseNone
+}
+
+\geometry{
+  body={6.5in, 8.5in},
+  left=1.0in,
+  top=1.25in
+}
+
+% Customize page headers
+\pagestyle{myheadings}
+\markright{\color{olive} Anshun Asher Zheng}
+\thispagestyle{empty}
+
+% Custom section fonts
+\usepackage[dvipsnames]{xcolor}
+\usepackage{sectsty}
+\sectionfont{\color{olive}\rmfamily\bfseries\Large\sc}
+\subsectionfont{\rmfamily\mdseries\itshape\large}
+
+
+
+
+% Other possible font commands include:
+% \ttfamily for teletype,
+% \sffamily for sans serif,
+% \bfseries for bold,
+% \scshape for small caps,
+% \normalsize, \large, \Large, \LARGE sizes.
+
+% Don't indent paragraphs.
+
+
+\setlength\parindent{0em}
+
+% Make lists without bullets
+\renewenvironment{itemize}{
+  \begin{list}{}{
+    \setlength{\leftmargin}{1.5em}
+  }
+}{
+  \end{list}
+}
+
+
+% Define a custom command for aligned items
+\newcommand{\itemAligned}[4]{
+  \item[$\blacksquare$]
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
+    \textbf{#1} & \textbf{#2} \\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}
+}
+
+\begin{document}
+
+% Place name at left
+{\huge \name}
+
+% Alternatively, print name centered and bold:
+%\centerline{\huge \bf \name}
+
+\vspace{0.25in}
+
+\begin{minipage}{0.45\linewidth}
+  % \href{https://www.ed.ac.uk/ppls}{University of Edinburgh} \\
+  % School of Philosophy, Psychology\\
+  % \& Language Sciences\\
+  % 3 Charles St, Edinburgh\\
+
+    \href{https://liberalarts.utexas.edu/linguistics/}{University of Texas at Austin} \\
+  The Department of Linguistics\\
+  305 E. \nth{23} Street STOP B5100\\
+ Austin, TX 78712\\
+\end{minipage}
+\begin{minipage}{0.45\linewidth}
+  \begin{tabular}{ll}
+    Email: & \href{asher.zheng@utexas.edu}{\tt asher.zheng@utexas.edu} \\
+    Homepage: & \href{https://asherz720.github.io/}{\tt https://asherz720.github.io/} \\
+  \end{tabular}
+\end{minipage}
+
+\section*{Education}
+\vspace{-1.5em}\hrulefill \vspace{-1.2em}
+
+\subsection*{\textsc{Degree Program}}
+% \begin{enumerate}
+
+
+\begin{enumerate}[leftmargin=*]
+  \itemAligned{University of Texas at Austin}{Austin, Texas}{Ph.D. student in Computational Linguistics}{08/2024 -- Present}
+  \vspace{-0.3cm}
+  \begin{itemize}
+    \item[-] Advisors: Junyi Jessy Li, David I. Beaver
+  \end{itemize}
+
+  \itemAligned{University of Edinburgh}{Edinburgh, Scotland}{Master of Science in Speech and Language Processing}{09/2022 -- 08/2023}
+  \vspace{-0.3cm}
+  \begin{itemize}
+    % \item A program combining Linguistics, Computer Science, NLP and Sound Technology.
+    \item[-] Dissertation: \\ \textit{Anticipating the Future: Forward-Looking Discourse Based on Question Under Discussion (QUD)}
+    \item[-] Supervisor: Catherine Lai
+    \item[-] First Class \textit{with distinction}
+  \end{itemize}
+
+  \itemAligned{Hanyang University}{Seoul, South Korea}{Bachelor of Arts in English Language and Literature}{09/2020 -- 08/2022}
+  \vspace{-0.3cm}
+  \begin{itemize}
+    % \item With a focus on Linguistics.
+    \item[-] Advisor: Ki Jeong Lee
+    \item[-] GPA: 3.96/4.0, 99.5/100
+    \item[-] \textit{summa cum laude} honors
+  \end{itemize}
+
+  % \itemAligned{Zhejiang Normal University}{Zhejiang, China}{Bachelor of Arts in Translation and Interpreting (resigned)}{09/2018 -- 08/2020}
+  % \vspace{-0.3cm}
+  % \begin{itemize}
+  %   % \item Completed first two-year training in English-Chinese (E-C) translation and interpreting.
+  %   \item[-] GPA: 3.95/5.0, 91/100
+  % \end{itemize}
+  
+\end{enumerate}
+
+
+
+    % \begin{itemize}
+    %     \item The CP domain: semantic and cartographic approaches (Susanne Wurmbrand), An even number of odd puzzles in Ellipsis (Ur Shlonsky, Adam Szczegielniak), The Syntax of Ditransitives (Marcel den Dikken), Puzzles in Semantics and Pragmatics (Maria Esipova, Julie Goncharov, \& Hedde Zeijlstra)
+    % \end{itemize}
+    % \begin{itemize}
+    %     \item Introduction to syntax (Marieke Meelen), Tone analysis (Christian Rapold), Introduction to phonetics and phonology (Ahmed Sosal), Historical linguistics (Marijn van Putten)
+    % \end{itemize}
+
+    %  \begin{itemize}
+    %     \item Introduction to Semantics (Vera Hohaus, Wataru Uegaki), Semantic Universals (Wataru Uegaki, Milica Deni)
+    % \end{itemize}
+
+\subsection*{\textsc{Non-Degree Program}}
+\begin{description}[align=parleft, labelsep=2cm]
+    \item[\rm \textit{2024}] The \nth{8} NYI Global Institute of Cultural, Cognitive, and Linguistic Studies
+    \item[\rm \textit{2023}] The \nth{7} NYI Global Institute of Cultural, Cognitive, and Linguistic Studies
+    \item[\rm \textit{2021}] Summer School in Languages and Linguistics, Leiden University
+    \item[] \nth{32} European Summer School in Logic, Language and Information
+    \item[] Eastern Generative Grammar Summer School
+\end{description}
+
+\section*{Research Interests}
+\vspace{-1.5em}\hrulefill \vspace{-0.5em}
+\begin{description}[align=parleft, labelsep=2cm]
+\item[\rm \textit{Broad}] Computational Pragmatics, Natural Language Processing, Semantics
+\item[\rm \textit{Narrow}] Question Under Discussion (QUD), Non-cooperative Discourse, LLM Pragmatics
+\item [\rm \phantom{Narrow}] Safe Alignment
+\item[\rm \textit{Languages}] Mandarin, English, Korean
+\end{description}
+
+
+
+\section*{Publications}
+\vspace{-1.5em}\hrulefill \vspace{-1.2em}
+\subsection*{\textsc{Dissertations}}
+\begin{enumerate}
+    \item \textbf{Anshun, Zheng}. 2023. Anticipating the Future: Forward-Looking Discourse Based on Question Under Discussion (QUD), M.Sc. Thesis, {\it University of Edinburgh }, Edinburgh, Scotland. (\textit{Distinction})
+\end{enumerate}
+
+% \subsection*{Manuscripts}
+
+% \begin{enumerate}[resume]
+
+
+% \end{enumerate}
+\subsection*{\textsc{Journals}}
+\begin{enumerate}[resume]
+    \item \textbf{Anshun Asher, Zheng}, Junyi Jessy, Li, David I., Beaver. Strategic Dialogue Assessment: The Crooked Path to Innocence, {\it Dialogue and Discourse} 17(1), 1-53.
+\end{enumerate}
+
+\subsection*{\textsc{Proceedings}}
+\begin{enumerate}[resume]
+\item Ramya Namuduri, Manya Wadhwa, \textbf{Anshun Asher, Zheng}, Greg Durrett and Junyi Jessy Li. GENIE: A Fine-Grained Measure for Novelty, {\it In Proceedings of The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)}
+
+\item Ramya Namuduri, Yating Wu, \textbf{Anshun Asher, Zheng}, Manya Wadhwa, Greg Durrett and Junyi Jessy Li. QUDsim: Quantifying Discourse Similarities in LLM-Generated Text, {\it In Proceedings of the \nth{2} Conference on Language Modeling, (COLM 2025)}
+
+\item \textbf{Anshun Asher, Zheng}. \textit{Nandao}-Qs: When Surprise Sparks Inquiry, (\textit{to appear}). {\it In Proceedings of the the \nth{43} West Coast Conference on Formal Linguistics (WCCFL 43)}
+
+\item \textbf{Anshun, Zheng}. CP Selection at the Syntax-Semantics Interface: A Case Study in Mandarin \textit{think} ``\textit{xiang}", 2024, {\it In Proceedings of the \nth{23} Meeting of the
+Texas Linguistics Society, TLS2024}
+
+\item \textbf{Anshun, Zheng}. Dynamic Questions: Evidence from Mandarin Think--``Xiang", 2023, {\it In Proceedings of the 4th Workshop on Inquisitiveness Below and Beyond the Sentence Boundary (InqBnB4), IWCS2023}, pages 40-49, Nancy, France. Association for Computational Linguistics.
+\end{enumerate}
+
+\subsection*{\textsc{Preprints \& Technical Reports}}
+\begin{enumerate}[resume]
+\item \textbf{Anshun Asher, Zheng}, Weili Cao, Fangcong Yin, David Beaver, Junyi Jessy Li. Assertion and Belief: Moore's Paradox in Language Models, {\it arXiv}, 2026.
+
+\item \textbf{Anshun Asher, Zheng}, Kanishka Misra, David I. Beaver and Junyi Jessy Li. HERO'S JOURNEY: Testing Complex Rule Induction with Text Games, {\it arXiv}, 2026.
+
+\item K2 Team, Zhengzhong Liu, Haonan Li, \ldots\ \textbf{Anshun Asher Zheng}, \ldots\ Eric P. Xing. K2-Horizon: A Frontier Fleet of Open Source Language Models, {\it arXiv}, 2026.
+\end{enumerate}
+
+\section*{Presentations}
+\vspace{-1.5em}\hrulefill \vspace{-1.2em}
+
+
+\subsection*{\textsc{Refereed Conference Presentations}}
+
+\begin{description}[labelwidth=50pt,leftmargin=!]
+\item[\rm \textit{2023}] \textbf{Anshun, Zheng}. Dynamic Questions: Evidence from Mandarin Think--``Xiang", 2023, {\it The 4th Workshop on Inquisitiveness Below and Beyond the Sentence Boundary (InqBnB4), IWCS2023}, Universit\'e de Lorraine, June 20.
+\end{description}
+
+
+
+\subsection*{\textsc{Abstracts/Posters}}
+\begin{description}[labelwidth=50pt,leftmargin=!]
+\item[\rm \textit{2026}] \textbf{Anshun Asher, Zheng}, Junyi Jessy, Li, David I., Beaver. Strategic Dialogue Assessment: The Crooked Path to Innocence. Poster at \href{https://sites.google.com/view/codi-crac2026/home}{\textit{CODI-CRAC 2026}}.
+\item[] \textbf{Anshun Asher, Zheng}, Junyi Jessy, Li, David I., Beaver. Strategic Dialogue Assessment: The Crooked Path to Innocence. Poster at \href{https://2026.sigdial.org/}{\textit{SIGdial 2026}}.
+\item[\rm \textit{2025}] \textbf{Anshun, Zheng}. \textit{Nandao}-Qs: When Surprise Sparks Inquiry, 2025. \textit{the \nth{43} West Coast Conference on Formal Linguistics (WCCFL 43)} 
+\item[\rm \textit{2024}] \textbf{Anshun, Zheng}. Anticipating the Future: Forward-Looking Discourse Based on Question Under Discussion (QUD), 2024. Submitted to \textit{the \nth{48} Penn Linguistics Conference} 
+\item[\rm \textit{2024}] \textbf{Anshun, Zheng}. CP Selection at the Syntax-Semantics Interface: A Case Study in Mandarin \textit{think} ``xiang", 2023. Poster presentation at the \textit{Texas Linguistics Society 2024} (TLS2024), The University of Texas at Austin, February 23.
+\item[\rm \textit{2023}] \textbf{Anshun, Zheng}. CP Selection at the Syntax-Semantics Interface: A Case Study in Mandarin \textit{think} ``xiang", 2023. Poster presentation at the 2023 LSK Young Scholar Symposium, Korea University, December 8.
+\end{description}
+
+
+
+
+% \section*{Courses Taken}
+% \subsection*{Linguistics}
+% \begin{description}[labelwidth=50pt,leftmargin=!]
+%     \item[\rm \textit{UG}] Introduction to Linguistics (A), Syntax (A), Phonetics (A), Phonology (A), Psycholinguistics (A), Sociolinguistics (A), Second Language Acquisition (A), Historical Linguistics (A), Neurolinguistics (A), Discourse Analysis (A)
+%     \item[\rm \textit{PG}] Exploring Selection Puzzles in Formal Semantics and Pragmatics (A), Syntactic Theory (A)
+%     \item [\rm \textit{Creditless}] Tone Analysis (Christian Rapold), Cartography (Susi Wurmbrand), Ellipsis (Adam Szczegielniak \& Ur Shlonsky), Semantic Universals (Wataru Uegaki \& Milica Deni)
+% \end{description}
+    
+
+
+% \subsection*{Language Technology}
+% \begin{description}[labelwidth=50pt,leftmargin=!]
+%     \item [\rm \textit{UG}] Data Science (A), Artificial Intelligence and Machine Learning (A)
+%     \item[\rm \textit{PG}] Accelerated Natural Language Processing (B), Natural Language Understanding, Generation and Machine Translation (B), Speech Processing (A), Computer Programming for Speech and Language Processing (A), Speech Synthesis (A), Statistics and Quantitative Methods (B)
+% \end{description}
+
+
+\section*{Experience}
+\vspace{-1.5em}\hrulefill \vspace{-1.2em}
+% \subsection*{At Hanyang University}
+% \begin{itemize}
+% \item ENG3082 English Syntax (As a teaching assistant; 2022-1)
+% \item ENG2063 English Phonetics (As a teaching assistant; 2021-1)
+% \end{itemize}
+% \subsection*{\textsc{At Zhejiang Normal University}}
+% \begin{itemize}
+% \item Basic English (TA 2019-1,2)
+% \item Basic English Writing (TA 2018-2)
+
+% \end{itemize}
+
+\subsection*{\textsc{At \href{https://ifm.ai/}{Institute of Foundation Models (IFM)}}}
+\begin{itemize}
+\item AI Scientist Intern (Mentor: Mikhail Yurochkin) \hfill 2026
+    \begin{itemize}
+        \item[-] Involved in the development of K2-Horizon, a series of open-source foundation models.
+        \item[-] Designed pipelines to generate large-scale synthetic data for improving models' tool-calling ability and scientific workflow mastery.
+    \end{itemize}
+\end{itemize}
+
+\subsection*{\textsc{At University of Texas at Austin}}
+\begin{itemize}
+\item Graduate Research Assistant (Advisors: Junyi Jessy Li and David Beaver) \hfill 2024--present
+    \begin{itemize}
+        \item[-] Conduct and assist research projects on semantics, pragmatics, and computational discourse.
+    \end{itemize}
+\end{itemize}
+
+
+\section*{Honors \& Awards}
+\vspace{-1.5em}\hrulefill \vspace{-0.5em}
+\begin{itemize}
+    \item UT Professional Development Award (\$ 1092) \hfill 2026
+    \item UT Professional Development Award (\$ 1208) \hfill 2025
+    \item Hanyang International Excellence Awards (HIEA) ($\approx$\$12000), Hanyang University. \hfill2021 -- 2022
+    \item TOPIK Scholarship ($\approx$\$400), Hanyang University. \hfill2020
+    \item Hanyang International Scholarship Program (HISP) ($\approx$\$1500), Hanyang University. \hfill 2020
+    \item The University Scholarship, Zhejiang Normal University ($\approx$\$300).\hfill 2018 -- 2020
+    \item Outstanding Student Leader, Zhejiang Normal University. \hfill 2018 -- 2020.
+    % \item The 4th and 5th ``LSCAT" Translation Competition (E-C), Second and Third Place, 2020.
+\end{itemize}
+
+
+
+\section*{Services}
+\vspace{-1.5em}\hrulefill \vspace{-0.5em}
+\subsection*{Reviewing}
+\begin{itemize}
+    \item Journal of Linguistics, ACL ARR
+\end{itemize}
+\subsection*{Memberships}
+\begin{itemize}
+    \item Member of Associated Students of Linguistics (ASOL) at UT Austin \hfill 2024 -- Present
+    \item Member of Generative Linguistics in the Old World (GLOW) \hfill 2023 -- Present
+    \item Member of The Association for Logic, Language and Information \hfill 2021 -- Present
+    \item Member of UoE Meaning and Grammar Research Group (MGRG) \hfill 2022 -- 2023
+    
+\end{itemize}
+
+
+
+\section*{Languages \& Computing Skills}
+\vspace{-1.5em}\hrulefill \vspace{-0.5em}
+\begin{description}[align=parleft, labelwidth=3cm, leftmargin=!]
+\item[\rm \textit{Natural}] Mandarin, Chinese Wu (Native), English, Korean, Archaic Chinese (Advanced), Japanese, French (Intermediate), Thai, Latin (Elementary).
+\item[\rm \textit{Programming}] Python, JavaScript, R, \LaTeX, Praat, Html, SQLite.
+\item[\rm \textit{Frameworks and Packages}] PyTorch, Scikit-Learn, Numpy, Pandas, Nltk, spaCy, vLLM, LangChain, CHILDES, Penn Treebanks, JsPsych.
+\end{description}
+
+
+\section*{References}
+\vspace{-1.5em}\hrulefill \vspace{-0.5em}
+\begin{itemize}
+    \item Junyi Jessy Li, Associate Professor, University of Texas at Austin, jessy@utexas.edu
+    \item David.I.Beaver, Professor, University of Texas at Austin, dib@utexas.edu
+    \item Catherine Lai, Lecturer, University of Edinburgh, c.lai@ed.ac.uk
+    \item Kajsa Dj{\"a}rv, Lecturer, University of Edinburgh, k.djarv@ed.ac.uk
+    \item Taehong Cho, Professor, Hanyang University, tcho@hanyang.ac.kr
+
+\end{itemize}
+
+\bigskip
+
+% Footer
+\begin{center}
+  \begin{footnotesize}
+    Last updated: \today \\
+    \href{\footerlink}{\texttt{\footerlink}}
+  \end{footnotesize}
+\end{center}
+
+\end{document}
